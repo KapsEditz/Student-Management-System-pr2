@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student-Management-System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .container button{
+            width: 49%;
+        }
+    </style>
+</head>
+<body class="form">
+    <header>
+        <nav>
+            <ul type="#">
+                <a href="index.html"> <li>Home</li> </a>
+                <a href="form.html"> <li>Add Student</li> </a>
+                <a href="data.html"> <li>View Students</li> </a>
+                <a href="about.html"><li>About</li></a>
+            </ul>
+        </nav>
+    </header>
+    <br><br>
+    <div class="div">
+        <form>
+            <h1>Student Data Entry</h1>
+            <label for="name">Full Name - </label><br>
+            <input type="text" name="name" id="name" placeholder="Enter your Full Name"><br>
+            <label for="eno">Enrollment Number - </label><br>
+            <input type="number" name="eno" id="eno" placeholder="Enter your Enrollment Number"><br>
+            <label for="br">Branch - </label><br>
+            <input type="text" name="br" id="br" placeholder="Enter your Branch"><br>
+            <label for="sem">Semester - </label><br>
+            <input type="text" name="sem" id="sem" placeholder="Enter your Semester"><br>
+            <label for="mno">Mobile Number - </label><br>
+            <input type="tel" name="mno" id="mno" placeholder="Enter your Mobile Number"><br>
+            <label for="email">Email - </label><br>
+            <input type="email" name="email" id="email" placeholder="Enter your Email"><br>
+            <label for="percent">Percent - </label><br>
+            <input type="number" name="percent" id="percent" placeholder="Enter your Percent"><br><br>
+            <button type="submit">Submit</button><br><br>
+            <div class="container">
+                <a href="index.html"><button type="button">Back</button></a>
+                <a href="data.html"><button type="button" style="margin-left: 5px;">Next</button></a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

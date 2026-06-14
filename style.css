@@ -1,0 +1,128 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.index{
+    background-color: black;
+    color: white;
+}
+nav{
+    background-color: rgb(50, 50, 50);
+    box-shadow: 0px 0px 15px whitesmoke;
+    border-radius: 10px;
+    position: sticky;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    font-size: larger;
+}
+li{
+    padding: 20px;
+    color: white;
+}
+.contain{
+    text-align: center;
+}
+fieldset{
+    background-color: rgb(50, 50, 50);
+    margin: 20px;
+    border-radius: 25px;
+    box-shadow: 0px 0px 15px whitesmoke;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background-color:rgb(50,50,50);
+    border-radius:10px;
+}
+a{
+    text-decoration: none;
+}
+
+
+.form{
+    background-color: black;
+}
+form{
+    width: 600px;
+    margin: auto;
+    border-radius: 15px;
+    background-color: rgb(30, 30, 30);
+    color: white;
+    padding: 20px;
+    box-shadow: 0px 0px 10px whitesmoke;
+}
+button{
+    width: 100%;
+    padding: 10px;
+}
+input{
+    width: 96%;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+
+.data{
+    background-color: black;
+    color: white;
+}
+table{
+    width: 70%;
+    background-color: rgb(30, 30, 30);
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    border-radius: 15px;
+    border: 1px solid whitesmoke;
+    border-collapse: collapse;
+    box-shadow: 0px 0px 10px white;
+}
+tr, td, th{
+    padding: 10px;
+}
+td,th{
+        border: 1px solid whitesmoke;
+}
+h1{
+    text-align: center;
+}
+
+
+.about{
+    background-color: black;
+}
+.aboutdiv{
+    background-color: rgb(30, 30, 30);
+    color: white;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px white;
+}
+.aboutdiv p{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+tr:hover{
+    background-color: rgb(60,60,60);
+}
+button:hover{
+    background-color: rgb(100,100,100);
+    color:white;
+    cursor:pointer;
+}
+li:hover{
+    background-color: rgb(80,80,80);
+    border-radius: 10px;
+}
+input:hover{
+    background-color: whitesmoke;
+}
